@@ -1,5 +1,3 @@
-🚧 Draft 🚧
-
 # Start a Video at a Given Position
 
 In this example, we'll demonstrate how to load a video source and start playback at a specific position using Pillarbox. This can be useful when you want to provide users with the option to begin watching a video from a predefined timestamp.
