@@ -1,3 +1,5 @@
+🚧 Draft 🚧 
+
 <img src="https://raw.githubusercontent.com/SRGSSR/pillarbox-web/main/docs/README-images/logo.jpg" width="50%" height="50%" alt="Pillarbox logo"><br>
 
 Pillarbox is a powerful video player library built on top of videojs. Pillarbox is designed to enable integrators to achieve the highest level of customisation. The key goals include:
