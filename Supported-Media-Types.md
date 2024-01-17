@@ -1,3 +1,5 @@
+🚧 Draft 🚧 
+
 Pillarbox provides extensive support for various media types, leveraging the capabilities of the [videojs/http-streaming](https://github.com/videojs/http-streaming) library. This ensures a seamless playback experience across different browsers. Below, you'll find a breakdown of supported media types along with compatibility details for Safari, Chrome, and Firefox.
 
 ## HLS and Dash Playback
