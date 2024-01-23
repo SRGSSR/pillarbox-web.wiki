@@ -4,7 +4,7 @@ Pillarbox's media playback capabilities are influenced by the browser's support 
 
 To delve deeper into how codecs work in browsers and to check the most up-to-date information, you can refer to the following online resources:
 
-1. [Video.js HTML5 Video Support](https://videojs.com/html5-video-support/) - A comprehensive overview of HTML5 video support, including codec information. [HTML5 Working with Media in HTML5](https://learn.microsoft.com/en-us/archive/msdn-magazine/2011/november/html5-working-with-media-in-html5#supported-media-formats-in-html5) also provides insights into supported media formats in HTML5.
+1. [Video.js HTML5 Video Support](https://videojs.com/html5-video-support/) - A comprehensive overview of HTML5 codec support by browser. [HTML5 Working with Media in HTML5](https://learn.microsoft.com/en-us/archive/msdn-magazine/2011/november/html5-working-with-media-in-html5#supported-media-formats-in-html5) also provides insights into supported media formats in HTML5.
 
 2. [Video Codecs - MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/Media/Formats/Video_codecs) - In-depth explanation of video codecs and their usage in browsers.
 
