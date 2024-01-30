@@ -1,8 +1,10 @@
 <img src="https://raw.githubusercontent.com/SRGSSR/pillarbox-web/main/docs/README-images/logo.jpg" width="50%" height="50%" alt="Pillarbox logo"><br>
 
-Pillarbox is a powerful video player library built on top of videojs. Pillarbox is designed to enable integrators to achieve the highest level of customisation. The key goals include:
+Pillarbox is a powerful video player library that extends the functionality of [video.js](https://videojs.com/). With Pillarbox, you can customize your video player to suit your specific needs and preferences. Some of the features that Pillarbox offers are:
 
-- **Simplified Setup:** Pillarbox aims to simplify the video player setup while maintaining flexibility for customization.
-- **Solid Playback Experience:** The library focuses on delivering a robust and reliable video playback experience. Pillarbox is versatile enough to support various types of content (see [[Supported Media Types|Supported-Media-Types]]).
-- **Low-Level API Exposure:** Pillarbox exposes a low-level API, allowing developers to have fine-grained control over the player behavior.
-- **Seamless SRGSSR Integration**.
+- Simplified Setup: You can easily create and configure your video player with Pillarbox, without sacrificing the flexibility to modify it later.
+- Solid Playback Experience: Pillarbox ensures a smooth and stable video playback experience across different devices and browsers. It also supports various types of media content, such as live streaming, adaptive bitrate, captions, and more  (see [[Supported Media Types|Supported-Media-Types]]).
+- Low-Level API Exposure: Pillarbox gives you access to a low-level API that lets you control every aspect of the player behavior, such as events, methods, properties, and options.
+- Seamless SRGSSR Integration: Pillarbox is designed to work seamlessly with the SRGSSR media platform, allowing you to leverage its features and services.
+
+To learn more about Pillarbox, you can check out the [[Getting Started|Getting-Started]] guide and our [Demo Application](https://srgssr.github.io/pillarbox-web/showcase). To learn more about video.js, you can visit the [Video.js Guides](https://videojs.com/guides) and the [API docs](https://docs.videojs.com/).
