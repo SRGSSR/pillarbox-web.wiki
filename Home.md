@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/SRGSSR/pillarbox-web/main/docs/README-images/logo.jpg" width="50%" height="50%" alt="Pillarbox logo"><br>
 
-Pillarbox is a powerful video player library that extends the functionality of [video.js](https://videojs.com/). With Pillarbox, you can customize your video player to suit your specific needs and preferences. Some of the features that Pillarbox offers are:
+Pillarbox is a powerful video player library. This web SDK extends the functionality of [video.js](https://videojs.com/) allowing you to customize the player experience to suit your specific needs and preferences. Some of the features that Pillarbox offers are:
 
 - Simplified Setup: You can easily create and configure your video player with Pillarbox, without sacrificing the flexibility to modify it later.
 - Solid Playback Experience: Pillarbox ensures a smooth and stable video playback experience across different devices and browsers. It also supports various types of media content, such as live streaming, adaptive bitrate, captions, and more  (see [[Supported Media Types|Supported-Media-Types]]).
