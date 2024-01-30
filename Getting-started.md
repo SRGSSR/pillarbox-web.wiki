@@ -27,6 +27,10 @@ const player = new Pillarbox('my-player', {// Options... });
 player.src({ src: 'urn:swi:video:48115940', type: 'srgssr/urn' });
 ```
 
+### Player workflows
+
+For a comprehensive guide on player workflows, refer to the official [Video.js Player Workflows Guide](https://videojs.com/guides/player-workflows/). More showcases and examples ara available in the [Pillarbox Demo Application](https://srgssr.github.io/pillarbox-web/showcase).
+
 ### Pillarbox flavours
 
 Pillarbox comes in two variants:
