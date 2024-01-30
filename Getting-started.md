@@ -94,7 +94,7 @@ This option indicates that the video is to be played "inline", that is within th
 
 #### `plugins.eme`
 
-This property enables the EME plugin, which allows the player to handle encrypted media content using a Content Decryption Module (CDM). The CDM is responsible for decrypting the media and enforcing the license policy. See [[Pillarbox DRM Support|Supported-Media-Types#drm-support]. 
+This property enables the EME plugin, which allows the player to handle encrypted media content using a Content Decryption Module (CDM). The CDM is responsible for decrypting the media and enforcing the license policy. See [[Pillarbox DRM Support|Supported-Media-Types#drm-support]]. 
 
 - Default: `true`
 - [Video.js Plugins Option](https://videojs.com/guides/options/#plugins)
