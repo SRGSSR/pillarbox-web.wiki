@@ -7,4 +7,4 @@ Pillarbox is a powerful video player library. This web SDK extends the functiona
 - Low-Level API Exposure: Pillarbox gives you access to a low-level API that lets you control every aspect of the player behavior, such as events, methods, properties, and options.
 - Seamless SRGSSR Integration: Pillarbox is designed to work seamlessly with the SRGSSR media platform, allowing you to leverage its features and services.
 
-To learn more about Pillarbox, you can check out the [[Getting Started|Getting-Started]] guide and our [Demo Application](https://srgssr.github.io/pillarbox-web/showcase). To learn more about video.js, you can visit the [Video.js Guides](https://videojs.com/guides) and the [API docs](https://docs.videojs.com/).
+To learn more about Pillarbox, you can check out the [[Getting Started|Getting-Started]] guide and our [Demo Application](https://srgssr.github.io/pillarbox-web/showcase).
