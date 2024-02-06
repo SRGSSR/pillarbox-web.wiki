@@ -1,6 +1,6 @@
 ## API Documentation
 
-Pillarbox serves as a superset of video.js, making all the available API features from video.js accessible without any modification. For more detailed information and guidance on utilizing the API you can refer to the [Pillarbox Web API Documentation](https://srgssr.github.io/pillarbox-web/api/). To learn more about video.js, you can visit the [Video.js Guides](https://videojs.com/guides) and the [Video.js API docs](https://docs.videojs.com/).
+Pillarbox serves as a superset of video.js, making all the available API features from video.js accessible without any modification. For more detailed guidance on utilizing the API you can refer to the [Pillarbox Web API Documentation](https://srgssr.github.io/pillarbox-web/api/). To learn more about video.js, you can visit the [Video.js Guides](https://videojs.com/guides) and the [Video.js API docs](https://docs.videojs.com/).
 
 ## Player workflows
 
